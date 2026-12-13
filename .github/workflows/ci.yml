@@ -1,0 +1,58 @@
+name: CI - El Tacon
+
+on:
+  push:
+    branches:
+      - main
+      - "ci/**"
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    name: Validate website
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+
+    steps:
+      # Descargar el repositorio
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Verificar la estructura del proyecto
+      - name: Check project structure
+        run: |
+          test -f index.html
+          test -d css
+          test -d js
+          test -d assets
+
+      # Configurar Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      # Validar sintaxis de JavaScript
+      - name: Validate JavaScript syntax
+        run: |
+          find js -type f -name "*.js" -exec node --check {} \;
+
+      # Validar HTML
+      - name: Validate HTML
+        run: |
+          npx --yes html-validate index.html
+
+      # Instalar herramientas para validar CSS
+      - name: Install CSS validator
+        run: |
+          npm install --no-save --no-package-lock stylelint stylelint-config-standard
+
+      # Validar CSS
+      - name: Validate CSS
+        run: |
+          npx stylelint "css/**/*.css" --config .stylelintrc.json
