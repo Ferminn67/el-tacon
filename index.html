@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="eL TaCOn: tacos mexicanos preparados con ingredientes frescos. Conoce nuestro menú, precios y horarios.">
+
+    <title>eL TaCOn | Auténtico sabor mexicano</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navegación principal -->
+    <header class="header" id="inicio">
+        <nav class="navbar container" aria-label="Navegación principal">
+
+            <a href="#inicio" class="logo">
+                eL <span>TaCOn.</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="nav-links"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Nuestro menú</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+                <li><a href="#contacto" class="nav-button">Contáctanos</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Presentación principal -->
+        <section class="hero">
+            <div class="hero-content container">
+
+                <div class="hero-text">
+                    <span class="eyebrow">AUTÉNTICO SABOR MEXICANO</span>
+
+                    <h1>
+                        Cada taco tiene
+                        <span>su historia.</span>
+                    </h1>
+
+                    <p>
+                        Ingredientes frescos, recetas llenas de tradición
+                        y mucho sabor en cada bocado.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn btn-primary">
+                            Explorar menú
+                        </a>
+
+                        <a href="#nosotros" class="btn btn-outline">
+                            Conócenos
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=1000&auto=format&fit=crop&q=85"
+                        alt="Variedad de tacos mexicanos preparados"
+                    >
+                    <div class="image-label">
+                        <span>🌮</span>
+                        <div>
+                            <strong>Hechos con pasión</strong>
+                            <small>Frescos todos los días</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Información del restaurante -->
+        <section class="about section" id="nosotros">
+            <div class="container about-content">
+
+                <div class="section-heading">
+                    <span class="eyebrow">NUESTRA ESENCIA</span>
+                    <h2>Más que tacos,<br>una experiencia.</h2>
+                </div>
+
+                <div class="about-description">
+                    <p>
+                        En eL TaCOn creemos que la buena comida comienza
+                        con buenos ingredientes. Preparamos cada taco
+                        al momento, combinando sabores tradicionales
+                        con un toque especial.
+                    </p>
+
+                    <p>
+                        Nuestro objetivo es ofrecerte comida deliciosa,
+                        atención cercana y una experiencia que quieras
+                        repetir.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Menú de productos -->
+        <section class="menu-section section" id="menu">
+            <div class="container">
+
+                <div class="section-heading centered">
+                    <span class="eyebrow">DIRECTAMENTE A TU MESA</span>
+                    <h2>Nuestro menú</h2>
+                    <p>
+                        Encuentra tu favorito entre nuestras
+                        especialidades.
+                    </p>
+                </div>
+
+                <div class="products-grid">
+
+                    <article class="product-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=700&auto=format&fit=crop&q=85"
+                            alt="Tacos al pastor"
+                            loading="lazy"
+                        >
+
+                        <div class="product-info">
+                            <div class="product-title">
+                                <h3>Tacos al Pastor</h3>
+                                <span class="price">RD$180</span>
+                            </div>
+
+                            <p>
+                                Cerdo marinado, piña, cilantro
+                                y cebolla.
+                            </p>
+
+                            <span class="product-tag">Favorito</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?w=700&auto=format&fit=crop&q=85"
+                            alt="Tacos de carne"
+                            loading="lazy"
+                        >
+
+                        <div class="product-info">
+                            <div class="product-title">
+                                <h3>Tacos de Res</h3>
+                                <span class="price">RD$220</span>
+                            </div>
+
+                            <p>
+                                Carne de res sazonada, vegetales
+                                frescos y salsa especial.
+                            </p>
+
+                            <span class="product-tag">Especialidad</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=700&auto=format&fit=crop&q=85"
+                            alt="Tacos de pollo"
+                            loading="lazy"
+                        >
+
+                        <div class="product-info">
+                            <div class="product-title">
+                                <h3>Tacos de Pollo</h3>
+                                <span class="price">RD$160</span>
+                            </div>
+
+                            <p>
+                                Pollo a la plancha, aguacate
+                                y vegetales.
+                            </p>
+
+                            <span class="product-tag">Clásico</span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="menu-footer">
+                    <p>¿Ya sabes cuál vas a probar?</p>
+                    <a href="#contacto" class="btn btn-primary">
+                        Haz tu pedido
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Horarios de atención -->
+        <section class="schedule-section section" id="horarios">
+            <div class="container schedule-content">
+
+                <div class="schedule-text">
+                    <span class="eyebrow">TE ESPERAMOS</span>
+                    <h2>Siempre hay un buen momento para un taco.</h2>
+                    <p>
+                        Consulta nuestros horarios y visítanos
+                        para disfrutar de algo delicioso.
+                    </p>
+                </div>
+
+                <div class="schedule-card">
+                    <h3>Horarios de atención</h3>
+
+                    <ul class="schedule-list">
+                        <li>
+                            <span>Lunes - Viernes</span>
+                            <strong>11:00 AM - 10:00 PM</strong>
+                        </li>
+
+                        <li>
+                            <span>Sábados</span>
+                            <strong>12:00 PM - 11:00 PM</strong>
+                        </li>
+
+                        <li>
+                            <span>Domingos</span>
+                            <strong>12:00 PM - 8:00 PM</strong>
+                        </li>
+                    </ul>
+
+                    <div class="schedule-note">
+                        <span>●</span>
+                        ¡Te esperamos!
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section class="contact-section section" id="contacto">
+            <div class="container contact-content">
+
+                <div>
+                    <span class="eyebrow">VEN A CONOCERNOS</span>
+                    <h2>El próximo taco<br>te está esperando.</h2>
+                    <p>
+                        Escríbenos y consulta nuestras especialidades.
+                    </p>
+                </div>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <div>
+                            <strong>Ubicación</strong>
+                            <p>Santo Domingo, República Dominicana</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <div>
+                            <strong>Teléfono</strong>
+                            <p>809-000-0000</p>
+                        </div>
+                    </div>
+
+                    <a
+                        href="https://wa.me/18090000000"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        Contactar por WhatsApp
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#inicio" class="logo footer-logo">
+                eL <span>TaCOn.</span>
+            </a>
+
+            <p>
+                © <span id="current-year"></span> eL TaCOn.
+                Todos los derechos reservados.
+            </p>
+
+            <a href="#inicio" class="back-top">
+                Volver arriba ↑
+            </a>
+
+        </div>
+    </footer>
+
+</body>
+</html>
