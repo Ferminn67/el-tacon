@@ -8,14 +8,12 @@
     --color-primary-light: #28513d;
     --color-secondary: #e76f32;
     --color-background: #f8f5ed;
-    --color-white: #ffffff;
+    --color-white: #fff;
     --color-text: #26352d;
     --color-muted: #777c74;
     --color-border: #e7e2d7;
-
     --font-body: 'DM Sans', sans-serif;
     --font-heading: 'Playfair Display', serif;
-
     --container-width: 1150px;
     --radius: 14px;
 }
@@ -234,7 +232,7 @@ button {
     padding: 16px 22px;
     border-radius: 12px;
     background: var(--color-white);
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 10px 35px rgb(0 0 0 / 12%);
 }
 
 .image-label > span {
@@ -310,7 +308,7 @@ button {
 
 .product-card:hover {
     transform: translateY(-7px);
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 15px 35px rgb(0 0 0 / 8%);
 }
 
 .product-card > img {
@@ -516,8 +514,7 @@ button {
    9. RESPONSIVE DESIGN
 ========================================= */
 
-@media (max-width: 850px) {
-
+@media (width <= 850px) {
     .nav-links {
         gap: 17px;
     }
@@ -541,8 +538,7 @@ button {
     }
 }
 
-@media (max-width: 650px) {
-
+@media (width <= 650px) {
     .section {
         padding: 75px 0;
     }
